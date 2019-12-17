@@ -1,80 +1,13 @@
-## Games & Ports
+# Guidelines for contributors
 
-| Name | OPK Link | Source | Requires Data Files? |
-|----------|:----:|:------:|---------------------:|
-Abuse |  | Inactive | No
-Cannonball |  | [Inactive](https://github.com/gameblabla/Cannonballs/raw/master/cannonball.opk) | OutRun (sitdown/upright, Rev B) Data Files (Unzipped), `~/.cannonball/roms/`
-Cannon Fodder |  | Legacy | No
-Chocolate Doom |  | Inactive | (Final) DOOM (2)/Heretic/Hexen/Strife Data Files
-DevilutionX |  | [Active Fork](https://github.com/glebm/devilutionX) | Diablo 1.09b Data File, `~/.local/share/diasurgical/diablo/diabdat.mpq`
-ECWolf |  | [Inactive](https://github.com/JohnnyonFlame/ecwolf) | Wolfenstein 3D/Spear of Destiny Data Files, `~/.ecwolf/`
-eDuke32 |  | [Inactive](https://github.com/zear/eduke32) | Duke Nukem 3D (Shareware/Registered/Plutonium Pak), `~/.eduke32/`
-FreeDink |  | [Inactive](https://www.gnu.org/software/freedink/) | No
-Hexen 2	- Hammer of Thyrion |  | [Inactive](https://github.com/JohnnyonFlame/gcw0-hexen2) | Hexen II Data Files, `~/.hexen2/data1`
-KOF - Flames of Courage v5 |  | [Legacy](https://sites.google.com/site/egstudiogamesen/kof-flames-of-courage-v5) | No
-NXEngine |  | Inactive | No
-Odamex |  | [Inactive](https://github.com/JohnnyonFlame/odamex) | (Final) DOOM (2) Data Files
-OpenBOR |  | [Inactive](https://github.com/DavidKnight247/OpenBOR-for-the-GCW0) | OpenBOR Game Pak Files, `~/.openbor/`
-OpenJazz |  | [Inactive](https://boards.dingoonity.org/gcw-development/openjazz-8914/) | Jazz Jackrabbit Data Files, `~/.openjazz/`
-OpenSonic |  | [Legacy](http://opensnc.sourceforge.net/home/index.php) | No
-OpenTyrian |  | [Inactive](https://github.com/JohnnyonFlame/OpenTyrian) | No
-POWDER |  | Inactive | No
-REminiscence |  | [Inactive](https://github.com/ElwingGit/GCW0_REminiscence) | Flashback Data Files, `~/.REminiscence/data/`
-Rockbot |  | [Inactive](https://github.com/protoman/rockbot) | No
-Rise of the Triad |  | [Inactive Fork](https://github.com/podulator/RoTT) | Rise of the Triad: The Dark War (Registered Version) Data Files, `~/.rott/data/`
-SDLQuake2 |  | [Inactive Fork](https://github.com/gameblabla/quake2-rs97) | Quake II (Shareware/Registered) Data Files, `~/.quake2/baseq2`
-Shadow Warrior |  | [Inactive Fork](https://github.com/JohnnyonFlame/gcw0-jfsw) | Shadow Warrior (Shareware/Registered) Data Files, `~/.jfsw/sw.grp`
-Streets of Rage Remake v5.1 |  | [Legacy](https://sega.com) | No
-Sonic Robo Blast 2 |  | [Inactive Fork](https://github.com/gameblabla/srb2-gcw) | No
-UMG-v0.4Demo |  | [Legacy](http://artur-rojek.eu/umg.php) | No
-Sqrxz (Remake) |  | Legacy | No
-Sqrxz 2: Two seconds 'til death |  | Legacy | No
-Sqrxz 3: Adventure for Love |  | Legacy | No
-Sqrxz 4: Cold Cash |  | Legacy | No
+Anyone is free to contribute new lines to the repo. For those wishing to push new software or updates, this is the format you should follow:
 
----
+```(Emulator) Hardware Emulated | Formal App Name | [VersionNumber_Date-of-release](Release OPK or Release Page link) | [StateOfDevelopment](Source code link) | Does software require data files? If so and required, put here - if so and it's optional, please note it as such; else, put 'No'```
 
-## Emulators
+`[StateOfDevelopment]` can be one of three statuses:
 
-| Name | OPK Link | Source | Requires System Files? |
-|------|:--------:|:------:|-----------------------:|
-Atari 5200 & 8-bits |  | [Inactive](https://github.com/kerheol/dingux-atari) | Atari BIOS, `~/.atari/roms/`
-DCaSTaway |  | [Legacy](https://boards.dingoonity.org/gcw-releases/dcastaway-an-atari-st-emulator/) | Atari ST TOS ROM
-DOSBox v0.74 |  | [Active Fork](https://github.com/soarqin/dosbox-rg350) | No
-FCEUX |  | [Active Fork](https://github.com/soarqin/fceux-for-retrogame) | No
-Gambatte |  | [Active Fork](https://github.com/bardeci/dot-matrix-simulator) | No
-Genesis Plus GX |  | [Inactive](https://github.com/DavidKnight247/Genesis-Plus-GX) | No
-Handy |  | [Active](https://github.com/gameblabla/handy-rs97) | No
-Mednafen |  | [Inactive](https://github.com/gameblabla/mednafen-gcw) | Various
-NGPCEmu	|  | [Active](https://github.com/gameblabla/NGPCemu) | No
-Nestopia |  | [Active](https://github.com/Derynect/nestopia) | ?
-OpenMSX	|  | [Active Upstream](https://github.com/openMSX/openMSX) | (Optional) BlueMSX Compatible System Folders
-Oswan_GCW0 |  | ['Soon to be replaced'](https://github.com/gameblabla/oswan) | No
-PCSX4All-Gamebla's C++ |  | [Active Fork](https://github.com/gameblabla/pcsx4all_rs97_rg350) | PlayStation BIOS, `~/.pcsx4all/bios/`
-PCSX4All-soarqin's C |  | [Active Fork](https://github.com/soarqin/RG350_pcsx4all) | PlayStation BIOS, `~/.pcsx4all/bios/`
-PicoDrive |  | [Active](https://github.com/gameblabla/apparentlydoesntexist) | (Optional) Sega/Mega CD BIOS Images, `~/.picodrive/`
-PocketSNES |  | [Active](https://github.com/soarqin/PocketSNES) | No
-ReGBA |  | [Active Fork](https://github.com/soarqin/ReGBA) | (Optional) Game Boy Advance BIOS, `~/.gpsp/gba_bios.bin`
-ScummVM	|  | [Active Fork](https://github.com/jbanes/scummvm) | No
-SMS Plus GX |  | [Active](https://github.com/gameblabla/sms_sdl) | No
-Snes9x |  | [Active Fork](https://github.com/soarqin/snes9x) | No
-Stella |  | [Inactive](https://github.com/DavidKnight247/Stella-3.9.3) | No
-Stella-Gamebla's |  | [Inactive](https://github.com/gameblabla/Stella-3.9.3) | No
-Temper |  | [Inactive](https://github.com/gameblabla/temper) | (Optional) PC-Engine Super System Card 3, `~/.temper/syscards/syscard3.pce`
-UAE4All |  | [Inactive](https://github.com/zear/uae4all) | Amiga 500 Kickstart ROM, `~/.uae4all/kick.rom`
-Unreal Speccy Portable |  | [Inactive](https://github.com/DavidKnight247/Unreal-Speccy-Emulator-GCW0-Edition) | No
-VECXEmu |  | [Active Fork](https://github.com/gameblabla/vecxemu) | No
-VICE |  | [Legacy](https://boards.dingoonity.org/gcw-zero-emulation/(testing)-vice-2-3/) | No
-VICE Launcher |  | [Inactive Fork](https://github.com/ThatOneSeong/notexistingyet) | VICE Data Folder, `/usr/local/share/VICE`
+* **Active:** App is in active development, and is expected to receive either new functional or aesthetic updates. If you're the main contributor/developer of the app in question, this should be the default.
 
----
+* **Inactive:** App is in somewhat active development, and has plans for new updates in the future, but has either stalled considerably or some other condition that has prevented contribution for a long period of time. This most implies an app that's a work-in-progress from another system (such as a GCW Zero project that may need updates for new hardware like the RG-350), and needs more or new contributors.
 
-## Applications
-
-| Name | OPK Link | Source |
-|------|:--------:|-------:|
-Bard Storyteller (Ebooks) |  | [Legacy](https://boards.dingoonity.org/gcw-releases/bard-storyteller-ebook-reader-with-text-to-speech/)
-FFPlay |  | [Inactive](https://github.com/denis-n-kuznetsov/FFmpeg-GCW0)
-Glutext |  | [Legacy](https://boards.dingoonity.org/gcw-releases/glutexto-1-2/)
-GMU |  | [Inactive](https://github.com/denis-n-kuznetsov/gmu)
-Oldplay |  | [Legacy](https://boards.dingoonity.org/gcw-releases/oldplay-for-opendingux/)
+* **Legacy:** App has either concluded development, or the main/supporting contributors have since abandoned the project, or there is no source provided which prevents further development from other contributors. This implies, for one reason or another, that the app in question is being provided for archival or historical purposes.
