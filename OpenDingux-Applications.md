@@ -47,6 +47,7 @@ Genesis Plus GX |  | [Inactive](https://github.com/DavidKnight247/Genesis-Plus-G
 Handy |  | [Active](https://github.com/gameblabla/handy-rs97) | No
 Mednafen |  | [Inactive](https://github.com/gameblabla/mednafen-gcw) | Various
 NGPCEmu	|  | [Active](https://github.com/gameblabla/NGPCemu) | No
+Nestopia |  | [Active](https://github.com/Derynect/nestopia) | ?
 OpenMSX	|  | [Active Upstream](https://github.com/openMSX/openMSX) | (Optional) BlueMSX Compatible System Folders
 Oswan_GCW0 |  | ['Soon to be replaced'](https://github.com/gameblabla/oswan) | No
 PCSX4All-Gamebla's C++ |  | [Active Fork](https://github.com/gameblabla/pcsx4all_rs97_rg350) | PlayStation BIOS, `~/.pcsx4all/bios/`
